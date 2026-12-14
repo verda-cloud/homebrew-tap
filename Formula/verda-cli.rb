@@ -5,21 +5,21 @@
 class VerdaCli < Formula
   desc "Verda CLI"
   homepage "https://github.com/verda-cloud/verda-cli"
-  version "1.12.0"
+  version "1.12.1"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/verda-cloud/verda-cli/releases/download/v1.12.0/verda_1.12.0_darwin_amd64.tar.gz"
-      sha256 "b9ff3ab00cefb4eb8c8b912e10e62cbdcec405872d2e633acc02d3286f4bf0cf"
+      url "https://github.com/verda-cloud/verda-cli/releases/download/v1.12.1/verda_1.12.1_darwin_amd64.tar.gz"
+      sha256 "e671888c6e9b385ac85a0d2ac9d607247e3e2607f7e12b75c577102f70620368"
 
       define_method(:install) do
         bin.install "verda"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/verda-cloud/verda-cli/releases/download/v1.12.0/verda_1.12.0_darwin_arm64.tar.gz"
-      sha256 "57228e76165dc985b4f22986f575c891a7f890307f880b6c9106f9cfde431457"
+      url "https://github.com/verda-cloud/verda-cli/releases/download/v1.12.1/verda_1.12.1_darwin_arm64.tar.gz"
+      sha256 "55322fcbfabd527c52d59808c33bd24790aedf7a02f2ef7b96d2dfdcc84f9b54"
 
       define_method(:install) do
         bin.install "verda"
@@ -29,15 +29,15 @@ class VerdaCli < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/verda-cloud/verda-cli/releases/download/v1.12.0/verda_1.12.0_linux_amd64.tar.gz"
-      sha256 "5f11141bf1fecad453e5daee649b38d113584d8fb99198c758bca3c4fdee2ba3"
+      url "https://github.com/verda-cloud/verda-cli/releases/download/v1.12.1/verda_1.12.1_linux_amd64.tar.gz"
+      sha256 "f95eb94421c0b8730963db6561726ab066f6d3253556671e8036ab6cfbc46167"
       define_method(:install) do
         bin.install "verda"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/verda-cloud/verda-cli/releases/download/v1.12.0/verda_1.12.0_linux_arm64.tar.gz"
-      sha256 "660b3d6be1129a4f2dafe7f2ef3f06cea8d0fbcb7b1fe39714a9478690dbe09f"
+      url "https://github.com/verda-cloud/verda-cli/releases/download/v1.12.1/verda_1.12.1_linux_arm64.tar.gz"
+      sha256 "6268bdae852010f2c7f18aa34353054e9c7db62472e006ecd75a7f4cc393add4"
       define_method(:install) do
         bin.install "verda"
       end
