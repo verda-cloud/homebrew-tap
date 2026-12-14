@@ -1,19 +1,19 @@
 {
-    "version": "1.12.0",
+    "version": "1.12.1",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/verda-cloud/verda-cli/releases/download/v1.12.0/verda_1.12.0_windows_amd64.zip",
+            "url": "https://github.com/verda-cloud/verda-cli/releases/download/v1.12.1/verda_1.12.1_windows_amd64.zip",
             "bin": [
                 "verda.exe"
             ],
-            "hash": "a9fc898652e3dd84e7ecfb13f49ce2a75734f804b85aeee46c70945816c4c28d"
+            "hash": "fc473ba87399eb68d347c0321d6e823cd4a9f65cdc3af31e25b91a81c2d82a19"
         },
         "arm64": {
-            "url": "https://github.com/verda-cloud/verda-cli/releases/download/v1.12.0/verda_1.12.0_windows_arm64.zip",
+            "url": "https://github.com/verda-cloud/verda-cli/releases/download/v1.12.1/verda_1.12.1_windows_arm64.zip",
             "bin": [
                 "verda.exe"
             ],
-            "hash": "78b2ebb965d917ea3dc70dac6cdaadbd1dd65441e287e4e346c6b4acd8de9378"
+            "hash": "9b924583fbd18542ffbf1ecb10ad89196f834c10580dba383c0fbcaba88a034b"
         }
     },
     "homepage": "https://github.com/verda-cloud/verda-cli",
